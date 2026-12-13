@@ -50,19 +50,10 @@ repositories for setup and API guidance when an older service is unavailable.
 | Prometheus | [Open Prometheus](https://dev.api.it-sl.ru/prometheus/graph) |
 | Previous Jira board | [Open board](https://zufar-team.atlassian.net/jira/software/projects/IL/boards/1) |
 | Previous Confluence space | [Open space](https://zufar-team.atlassian.net/wiki/home) |
-| Previous DevOps repository | [Iced-Latte-DevOps](https://github.com/Sunagatov/Iced-Latte-DevOps) |
+
+As of December 2026, the former `Iced-Latte-DevOps` address redirects here. See the [backend licence](https://github.com/Sunagatov/Iced-Latte/blob/development/LICENSE) and [frontend licence](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/LICENSE) for the terms that apply to each component.
 
 ## Maintaining the index
 
 Add a specification link next to its requirement ID when a document is ready.
 Keep implementation and local setup instructions in the owning code repository.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
