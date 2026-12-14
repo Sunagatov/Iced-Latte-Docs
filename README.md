@@ -36,6 +36,11 @@ the relevant page or OpenAPI file to check request fields and responses.
 | E9 | Order history and status | [Orders page](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/orders/page.tsx) · [Order API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/order-openapi.yaml) |
 | E10 | Search | [Search component](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/features/products/components/search/SearchBar.tsx) · [Keyword filter](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/product-openapi.yaml) |
 
+## Support and account updates
+
+- **Support chat** · [Chat widget](https://github.com/Sunagatov/Iced-Latte-Frontend/tree/development/src/features/support-chat) and [conversation API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/support-chat-openapi.yaml)
+- **Cart, favourites and profile updates** · [Session synchronization](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/docs/architecture/session-sync.md) and [synchronization API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/sync-openapi.yaml)
+
 ## Run and contribute
 
 - Follow the [backend setup](https://github.com/Sunagatov/Iced-Latte/blob/development/docs/getting-started.md) to start the local services. Open `http://localhost:8083/api/docs/swagger-ui/index.html` after the backend starts.
