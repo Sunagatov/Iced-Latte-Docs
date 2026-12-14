@@ -1,6 +1,6 @@
 # Iced Latte — Product Documentation
 
-The requirements and collaboration index for Iced Latte, an educational coffee marketplace.
+Use this index to find the web pages, API contracts and tests for the Iced Latte coffee marketplace.
 
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
@@ -18,42 +18,29 @@ The requirements and collaboration index for Iced Latte, an educational coffee m
 
 [Visit the application](https://iced-latte.uk).
 
-## Requirements
+## Feature index
 
-| ID | Feature | Specification |
+The original requirement IDs map to the current implementation. Start with
+the relevant page or OpenAPI file to check request fields and responses.
+
+| ID | Feature | Public reference |
 | --- | --- | --- |
-| E1 | Main page and product catalogue | [Read requirements](https://docs.google.com/document/d/1Vz_hrda29alM-YSVJN4GgEIPrzarXTeOFsUjGcUwqnQ/edit?usp=share_link) |
-| E2 | Product page | [Read requirements](https://docs.google.com/document/d/1-8brZGb0AddlOSaxiJ2tbFRTy7hFYAYVzK4BTWOUmOE/edit?usp=share_link) |
-| E3 | Shopping cart | [Read requirements](https://docs.google.com/document/d/1nFMG_91AR-ZGZCb3clVOi0iBRhWtvjHjRSvGs4JDH4U/edit?usp=drive_link) |
-| E4 | Favourite products | [Read requirements](https://docs.google.com/document/d/1oafcexskpylXCT3jQRvqnlcgZaPJ42CNRgI1YEfB8Rc/edit?usp=drive_link) |
-| E5 | Administration | No document linked yet |
-| E6 | Reviews and ratings | No document linked yet |
-| E7 | Sorting and filtering | No document linked yet |
-| E8 | Checkout | No document linked yet |
-| E9 | Order processing | No document linked yet |
-| E10 | Search | No document linked yet |
+| E1 | Home page and catalogue | [Storefront](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/page.tsx) · [Product API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/product-openapi.yaml) |
+| E2 | Product details | [Product page](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/product/%5Bid%5D/page.tsx) |
+| E3 | Shopping cart | [Cart page](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/cart/page.tsx) · [Cart API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/cart-openapi.yaml) |
+| E4 | Favourites | [Favourites page](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/favourites/page.tsx) · [Favourites API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/favorite-openapi.yaml) |
+| E5 | Order administration | [Admin order endpoints](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/order-openapi.yaml) |
+| E6 | Reviews and ratings | [Review API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/product-review-openapi.yaml) |
+| E7 | Sorting and filtering | [Catalogue parameters](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/product-openapi.yaml) |
+| E8 | Checkout | [Checkout page](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/checkout/page.tsx) · [Payment API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/payment-openapi.yaml) |
+| E9 | Order history and status | [Orders page](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/orders/page.tsx) · [Order API](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/order-openapi.yaml) |
+| E10 | Search | [Search component](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/features/products/components/search/SearchBar.tsx) · [Keyword filter](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/product-openapi.yaml) |
 
-## Collaboration
+## Run and contribute
 
-- [Team members](https://docs.google.com/spreadsheets/d/1WCTZU242424nm4k8JOFUJk3XDH0JjfpCfTgrr8g3ISU/edit?usp=sharing)
-- [Pull request requirements](https://docs.google.com/document/d/14d0PqEbhjko22W-wAKvBJb45iZb4u7UHpLgG4kCiEoZVicIY/edit?usp=sharing)
-- [Jira board](https://jira.it-sl.ru/secure/RapidBoard.jspa?rapidView=4&view=planning.nodetail&issueLimit=100#)
+- Follow the [backend setup](https://github.com/Sunagatov/Iced-Latte/blob/development/docs/getting-started.md) to start the local services. Open `http://localhost:8083/api/docs/swagger-ui/index.html` after the backend starts.
+- Use the [frontend setup](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/docs/getting-started.md) to connect the web app to the API.
+- Check the [backend contribution guide](https://github.com/Sunagatov/Iced-Latte/blob/development/.github/CONTRIBUTING.md) or [frontend contribution guide](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/.github/CONTRIBUTING.md) before opening a pull request.
+- Report issues in the [backend](https://github.com/Sunagatov/Iced-Latte/issues) or [frontend](https://github.com/Sunagatov/Iced-Latte-Frontend/issues) tracker.
 
-## Earlier environment and project links
-
-These addresses are retained from the original index. Check current application
-repositories for setup and API guidance when an older service is unavailable.
-
-| Resource | Original address |
-| --- | --- |
-| Swagger API documentation | [Open Swagger](https://iced-latte.uk/backend/api/docs/swagger-ui/index.html) |
-| Prometheus | [Open Prometheus](https://dev.api.it-sl.ru/prometheus/graph) |
-| Previous Jira board | [Open board](https://zufar-team.atlassian.net/jira/software/projects/IL/boards/1) |
-| Previous Confluence space | [Open space](https://zufar-team.atlassian.net/wiki/home) |
-
-As of December 2026, the former `Iced-Latte-DevOps` address redirects here. See the [backend licence](https://github.com/Sunagatov/Iced-Latte/blob/development/LICENSE) and [frontend licence](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/LICENSE) for the terms that apply to each component.
-
-## Maintaining the index
-
-Add a specification link next to its requirement ID when a document is ready.
-Keep implementation and local setup instructions in the owning code repository.
+The [backend licence](https://github.com/Sunagatov/Iced-Latte/blob/development/LICENSE) and [frontend licence](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/LICENSE) describe the terms for each component.
