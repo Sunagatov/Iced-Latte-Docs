@@ -14,7 +14,6 @@ Use this index to find the web pages, API contracts and tests for the Iced Latte
 | --- | --- |
 | Backend API | [Iced-Latte](https://github.com/Sunagatov/Iced-Latte) |
 | Web frontend | [Iced-Latte-Frontend](https://github.com/Sunagatov/Iced-Latte-Frontend) |
-| Automated QA | [Iced-Latte-QA](https://github.com/Sunagatov/Iced-Latte-QA) |
 
 [Visit the application](https://iced-latte.uk).
 
