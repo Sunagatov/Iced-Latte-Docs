@@ -1,12 +1,30 @@
-# Iced Latte — Product Documentation
+<div align="center">
+  <h1>Iced Latte · Product Documentation</h1>
+  <p><strong>☕ Follow a marketplace feature from the storefront to its API contract and tests.</strong></p>
+  <p>
+    <a href="https://iced-latte.uk/">🌐 Storefront</a> ·
+    <a href="#feature-index">📚 Feature index</a> ·
+    <a href="https://github.com/Sunagatov/Iced-Latte">⚙️ API</a> ·
+    <a href="https://github.com/Sunagatov/Iced-Latte-Frontend">🎨 Frontend</a>
+  </p>
+  <p>
+    <a href="https://github.com/Sunagatov/Iced-Latte/tree/development/src/main/resources/api-specs"><img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-357A38?style=flat-square"></a>
+    <a href="https://github.com/Sunagatov/Iced-Latte-Frontend/tree/development/e2e"><img alt="Browser tests" src="https://img.shields.io/badge/Browser_tests-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-Use this index to find the web pages, API contracts and tests for the Iced Latte coffee marketplace.
+## 🛒 Trace a cart change
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+1. Open the [cart page](https://github.com/Sunagatov/Iced-Latte-Frontend/blob/development/src/app/cart/page.tsx) to locate the customer action.
+2. Compare its request and response with the [cart contract](https://github.com/Sunagatov/Iced-Latte/blob/development/src/main/resources/api-specs/cart-openapi.yaml).
+3. Check the [API tests](https://github.com/Sunagatov/Iced-Latte/tree/development/src/test) and [browser scenarios](https://github.com/Sunagatov/Iced-Latte-Frontend/tree/development/e2e) for coverage.
+
+For a reproducible setup, pair the [API release](https://github.com/Sunagatov/Iced-Latte/releases/tag/v2026.12.15) with the [storefront release](https://github.com/Sunagatov/Iced-Latte-Frontend/releases/tag/v2026.12.15).
 
 ## Project repositories
 
@@ -14,8 +32,6 @@ Use this index to find the web pages, API contracts and tests for the Iced Latte
 | --- | --- |
 | Backend API | [Iced-Latte](https://github.com/Sunagatov/Iced-Latte) |
 | Web frontend | [Iced-Latte-Frontend](https://github.com/Sunagatov/Iced-Latte-Frontend) |
-
-[Visit the application](https://iced-latte.uk).
 
 ## Feature index
 
